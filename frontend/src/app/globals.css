@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Theme Variables ── */
+:root {
+  /* Dark mode (default) — slightly lighter black so dark logos remain visible */
+  --bg-primary: #121218;
+  --bg-secondary: rgba(255, 255, 255, 0.05);
+  --bg-tertiary: rgba(255, 255, 255, 0.03);
+  --fg-primary: #ffffff;
+  --fg-secondary: rgba(255, 255, 255, 0.7);
+  --fg-muted: rgba(255, 255, 255, 0.4);
+  --border-color: rgba(255, 255, 255, 0.1);
+  --border-hover: rgba(255, 255, 255, 0.2);
+  --glow-1: rgba(30, 30, 80, 0.25);
+  --glow-2: rgba(50, 20, 80, 0.15);
+}
+
+.light {
+  --bg-primary: #f5f5f8;
+  --bg-secondary: rgba(0, 0, 0, 0.04);
+  --bg-tertiary: rgba(0, 0, 0, 0.02);
+  --fg-primary: #111111;
+  --fg-secondary: rgba(0, 0, 0, 0.7);
+  --fg-muted: rgba(0, 0, 0, 0.4);
+  --border-color: rgba(0, 0, 0, 0.12);
+  --border-hover: rgba(0, 0, 0, 0.25);
+  --glow-1: rgba(138, 212, 255, 0.08);
+  --glow-2: rgba(180, 130, 255, 0.06);
+}
+
+body {
+  background: var(--bg-primary);
+  color: var(--fg-primary);
+  font-family: system-ui, -apple-system, sans-serif;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--border-hover);
+}
